@@ -2,6 +2,8 @@ package run.freefall
 
 import android.accessibilityservice.AccessibilityService
 import android.accessibilityservice.GestureDescription
+import android.accessibilityservice.AccessibilityService.TakeScreenshotCallback
+import android.accessibilityservice.AccessibilityService.ScreenshotResult
 import android.content.Intent
 import android.graphics.Bitmap
 import android.graphics.Path

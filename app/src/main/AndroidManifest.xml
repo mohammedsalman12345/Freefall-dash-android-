@@ -15,10 +15,6 @@
             </intent-filter>
         </activity>
 
-        <service android:name=".CaptureService"
-            android:foregroundServiceType="mediaProjection"
-            android:exported="false" />
-
         <service android:name=".ActionService"
             android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE"
             android:exported="true">
